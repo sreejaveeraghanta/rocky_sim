@@ -18,6 +18,13 @@ A 3D simulation of Rocky built using Rust and Bevy
 - Blender? (for 3D assets)
 
 
+## Rust installation 
+follow the instructions on the official rust website(https://rust-lang.org/tools/install/) or install with this command
+```
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+
 ## Run Simulator
 ```
 cargo run
