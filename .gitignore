@@ -3,3 +3,5 @@
 .idea/
 .vscode/
 *.blend1
+.rustc_info.json
+CACHEDIR.TAG
